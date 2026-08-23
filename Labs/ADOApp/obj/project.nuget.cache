@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "W1kYadEFmC0=",
+  "dgSpecHash": "JBnNog5/epo=",
   "success": true,
-  "projectFilePath": "D:\\DOTNET\\Labs\\DarapperApp\\DarapperApp.csproj",
+  "projectFilePath": "D:\\DOTNET\\Labs\\ADOApp\\DarapperApp.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\rahul\\.nuget\\packages\\bouncycastle.cryptography\\2.6.2\\bouncycastle.cryptography.2.6.2.nupkg.sha512",
     "C:\\Users\\rahul\\.nuget\\packages\\dapper\\2.1.79\\dapper.2.1.79.nupkg.sha512",

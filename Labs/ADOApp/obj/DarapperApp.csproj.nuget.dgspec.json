@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\DOTNET\\Labs\\DarapperApp\\DarapperApp.csproj": {}
+    "D:\\DOTNET\\Labs\\ADOApp\\DarapperApp.csproj": {}
   },
   "projects": {
-    "D:\\DOTNET\\Labs\\DarapperApp\\DarapperApp.csproj": {
+    "D:\\DOTNET\\Labs\\ADOApp\\DarapperApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\DOTNET\\Labs\\DarapperApp\\DarapperApp.csproj",
+        "projectUniqueName": "D:\\DOTNET\\Labs\\ADOApp\\DarapperApp.csproj",
         "projectName": "DarapperApp",
-        "projectPath": "D:\\DOTNET\\Labs\\DarapperApp\\DarapperApp.csproj",
+        "projectPath": "D:\\DOTNET\\Labs\\ADOApp\\DarapperApp.csproj",
         "packagesPath": "C:\\Users\\rahul\\.nuget\\packages\\",
-        "outputPath": "D:\\DOTNET\\Labs\\DarapperApp\\obj\\",
+        "outputPath": "D:\\DOTNET\\Labs\\ADOApp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\rahul\\AppData\\Roaming\\NuGet\\NuGet.Config"

@@ -5,37 +5,25 @@ class Program
 {
     static void Main()
     {
-        string connectionString =
-            "server=localhost;database=dapperdemodb;user=root;password=password;";
-
-        MySqlConnection connection =
-            new MySqlConnection(connectionString);
-
+        string connectionString = "server=localhost;database=dapperdemodb;user=root;password=password;";
+        MySqlConnection connection = new MySqlConnection(connectionString);
         try
         {
             connection.Open();
-
             Console.WriteLine("Connected to MySQL Successfully!");
 
- Console.Write("Enter ID: ");
-            int Id=int.Parse(Console.ReadLine()) ;
-
+            Console.Write("Enter ID: ");
+            int Id = int.Parse(Console.ReadLine());
             Console.Write("Enter Name: ");
             string Name = Console.ReadLine();
-
             Console.Write("Enter Email: ");
-            string Email  = (Console.ReadLine());
-
+            string Email = (Console.ReadLine());
             Console.Write("Enter Salary: ");
-            int Salary =int.Parse(Console.ReadLine()) ;
+            int Salary = int.Parse(Console.ReadLine());
+            string query ="INSERT INTO employees(Id,Name, Email, Salary) " +"VALUES(@Id,@Name, @Email, @Salary)";
 
-            string query =
-                "INSERT INTO employees(Id,Name, Email, Salary) " +
-                "VALUES(@Id,@Name, @Email, @Salary)";
-
-            MySqlCommand command =
-                new MySqlCommand(query, connection);
- command.Parameters.AddWithValue("@Id", Id);
+            MySqlCommand command = new MySqlCommand(query, connection);
+            command.Parameters.AddWithValue("@Id", Id);
             command.Parameters.AddWithValue("@Name", Name);
             command.Parameters.AddWithValue("@Email", Email);
             command.Parameters.AddWithValue("@Salary", Salary);

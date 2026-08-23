@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DarapperApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1b40ab54b1b3098835d4cad8ca68f99e95406923")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cbe9dedb44d74ee47785499f867c9a58a9dcf908")]
 [assembly: System.Reflection.AssemblyProductAttribute("DarapperApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DarapperApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
