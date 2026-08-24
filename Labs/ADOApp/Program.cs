@@ -5,8 +5,11 @@ class Program
 {
     static void Main()
     {
+        //connection
         string connectionString = "server=localhost;database=dapperdemodb;user=root;password=password;";
         MySqlConnection connection = new MySqlConnection(connectionString);
+       
+       
         try
         {
             connection.Open();

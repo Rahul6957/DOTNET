@@ -559,11 +559,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\DB1\\DB1\\DB1.csproj",
+      "projectUniqueName": "D:\\DOTNET\\Labs\\DB1\\DB1\\DB1.csproj",
       "projectName": "DB1",
-      "projectPath": "D:\\DB1\\DB1\\DB1.csproj",
+      "projectPath": "D:\\DOTNET\\Labs\\DB1\\DB1\\DB1.csproj",
       "packagesPath": "C:\\Users\\rahul\\.nuget\\packages\\",
-      "outputPath": "D:\\DB1\\DB1\\obj\\",
+      "outputPath": "D:\\DOTNET\\Labs\\DB1\\DB1\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\rahul\\AppData\\Roaming\\NuGet\\NuGet.Config"
