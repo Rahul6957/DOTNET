@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CRUD_DRAPPER_APP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0de466d0675e910bf11a98883326e2c13528618d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6b842695c797fbf36b771ed5ca54a7088b3e6a8")]
 [assembly: System.Reflection.AssemblyProductAttribute("CRUD_DRAPPER_APP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CRUD_DRAPPER_APP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
