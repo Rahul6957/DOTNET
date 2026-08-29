@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\DOTNET\\Labs\\COLLECTIONDEMOAPP\\COLLECTIONDEMOAPP.csproj": {}
+    "D:\\DOTNET\\Labs\\Attendence\\Attendence.csproj": {}
   },
   "projects": {
-    "D:\\DOTNET\\Labs\\COLLECTIONDEMOAPP\\COLLECTIONDEMOAPP.csproj": {
+    "D:\\DOTNET\\Labs\\Attendence\\Attendence.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\DOTNET\\Labs\\COLLECTIONDEMOAPP\\COLLECTIONDEMOAPP.csproj",
-        "projectName": "COLLECTIONDEMOAPP",
-        "projectPath": "D:\\DOTNET\\Labs\\COLLECTIONDEMOAPP\\COLLECTIONDEMOAPP.csproj",
+        "projectUniqueName": "D:\\DOTNET\\Labs\\Attendence\\Attendence.csproj",
+        "projectName": "Attendence",
+        "projectPath": "D:\\DOTNET\\Labs\\Attendence\\Attendence.csproj",
         "packagesPath": "C:\\Users\\rahul\\.nuget\\packages\\",
-        "outputPath": "D:\\DOTNET\\Labs\\COLLECTIONDEMOAPP\\obj\\",
+        "outputPath": "D:\\DOTNET\\Labs\\Attendence\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\rahul\\AppData\\Roaming\\NuGet\\NuGet.Config"
