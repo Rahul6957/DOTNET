@@ -1,7 +1,6 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using rezer_Pages.Models;
-
 namespace rezer_Pages.Controllers;
 
 public class HomeController : Controller

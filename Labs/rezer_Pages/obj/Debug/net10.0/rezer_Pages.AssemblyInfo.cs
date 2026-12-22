@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("rezer_Pages")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0de466d0675e910bf11a98883326e2c13528618d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f376fad2e8e24dd43a3010d8cd2999ba6e415095")]
 [assembly: System.Reflection.AssemblyProductAttribute("rezer_Pages")]
 [assembly: System.Reflection.AssemblyTitleAttribute("rezer_Pages")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
